@@ -10,13 +10,13 @@
       "name": "ai-sdlc-es",
       "source": "./plugins/ai-sdlc-es",
       "description": "Prompts AI-SDLC en español, una skill por fase",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "name": "ai-sdlc-en",
       "source": "./plugins/ai-sdlc-en",
       "description": "AI-SDLC prompts in English, one skill per phase",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
