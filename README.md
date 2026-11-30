@@ -3,10 +3,10 @@
 **[Español](#español) · [English](#english)**
 
 112 prompts de ingeniería de software del marco **AI-SDLC Pro**, empaquetados como
-*skills* (`SKILL.md`) por fase del ciclo de vida: 18 skills en español y 18 en inglés.
+*skills* (`SKILL.md`) por fase del ciclo de vida: 19 skills en español y 19 en inglés.
 
 112 software engineering prompts from the **AI-SDLC Pro** framework, packaged as
-`SKILL.md` *skills* per lifecycle phase: 18 skills in Spanish and 18 in English.
+`SKILL.md` *skills* per lifecycle phase: 19 skills in Spanish and 19 in English.
 
 > Proyecto independiente de Lion Systems; no es un producto oficial de Anthropic ni de OpenAI.
 > Independent project by Lion Systems; not an official Anthropic or OpenAI product.
@@ -24,6 +24,7 @@ el prompt que necesita desde `references/`, junto con el contexto `00-framework.
 
 | Skill | Fase | Prompts |
 |---|---|---|
+| `sdlc-como-desarrollar-un-sistema` | Punto de entrada: «¿cómo desarrollo un sistema para…?» | — |
 | `sdlc-fundamentos` | Fundamentos del proyecto y gobernanza de agentes | 13 |
 | `sdlc-comprension` | Comprensión del repositorio y de los procesos | 2 |
 | `sdlc-analisis` | Análisis de requerimientos e issues | 8 |
@@ -106,6 +107,7 @@ only sees each phase's name and description; when your request matches ("analyze
 
 | Skill | Phase | Prompts |
 |---|---|---|
+| `sdlc-how-to-build-a-system` | Entry point: "how do I build a system for…?" | — |
 | `sdlc-foundations` | Project foundations and agent governance | 13 |
 | `sdlc-comprehension` | Repository and process comprehension | 2 |
 | `sdlc-analysis` | Requirements and issue analysis | 8 |
@@ -191,4 +193,4 @@ no se edita a mano. Para proponer cambios a un prompt, abre un issue o PR allí.
 `python3 scripts/validate_skills.py` comprueba el frontmatter, los enlaces, la atribución y
 que no haya secretos. / This repository is **generated** from the source repo; do not edit by hand.
 
-Versión / Version: 1.0.0
+Versión / Version: 1.1.0
